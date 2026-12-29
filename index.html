@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Will Tonkel: projects and ideas</title>
+<meta name="description" content="Will Tonkel's projects and ideas: the five to see first, everything else he has built, and what is still on the bench.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--
+  Editing notes
+  - Top five: each project is one <li class="feature"> block. Reorder the blocks
+    to change the ranking, then fix the 01–05 numbers.
+  - Also built: one <article class="card"> per project.
+  - Ideas: one <li> per idea.
+-->
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Will Tonkel</a>
+    <nav>
+      <a href="#top-five">Top five</a>
+      <a href="#built">Also built</a>
+      <a href="#ideas">Ideas</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section id="top" class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+      <p class="eyebrow">Software &amp; AI agent engineer</p>
+      <h1>I ship products, and the <em>agent fleets</em> that help build them.</h1>
+      <p class="lede">I'm Will. I take products from first commit to production: a mental-health app live in both app stores, an AI-native CRM in pilot, and the multi-agent tooling I use every day to build them. Here are the five projects I'd show you first, the rest of what I've built, and the ideas still on the bench.</p>
+      <div class="actions">
+        <a class="button primary" href="#top-five">See the top five</a>
+        <a class="button" href="mailto:w.tucker.cac@gmail.com">Email me</a>
+      </div>
+    </div>
+    <img class="photo" src="photo.jpg" alt="Will Tonkel">
+  </div>
+</section>
+
+<section id="top-five" class="top-five">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The top five</p>
+      <h2>Start here.</h2>
+    </div>
+
+    <ol class="features">
+
+      <li class="feature">
+        <div class="num" aria-hidden="true">01</div>
+        <div class="feature-body">
+          <p class="meta"><span class="status">Live in both app stores</span> Tech Lead · Apr 2026 – present</p>
+          <h3>Healthy Mind Map</h3>
+          <p class="tagline">A mental-health app on the App Store and Google Play.</p>
+          <p>I lead the team behind it and still ship features. I built the iOS home-screen and lock-screen widgets, rebuilt sign-up with two-factor verification, and built an AI mood check-in companion with crisis-safety handling that is awaiting clinical sign-off.</p>
+          <ul class="tags">
+            <li>React Native</li>
+            <li>TypeScript</li>
+            <li>Firebase</li>
+            <li>Claude API</li>
+            <li>iOS widgets</li>
+          </ul>
+        </div>
+        <div class="proof">
+          <strong>iOS + Android</strong>
+          <span>shipped and live in both stores</span>
+        </div>
+      </li>
+
+      <li class="feature">
+        <div class="num" aria-hidden="true">02</div>
+        <div class="feature-body">
+          <p class="meta"><span class="status">In pilot with a customer</span> Software Engineer · May 2026 – present</p>
+          <h3>Counterpart</h3>
+          <p class="tagline">An AI-native CRM for countertop fabrication shops.</p>
+          <p>I built the AI plan reader that turns kitchen floor-plan PDFs into editable countertop takeoffs, and tuned it against regression tests. I own the job pipeline from templating to install, and shipped the customer portal and a bilingual English/Spanish field-task flow.</p>
+          <ul class="tags">
+            <li>Next.js</li>
+            <li>TypeScript</li>
+            <li>Postgres</li>
+            <li>Claude vision</li>
+            <li>Playwright</li>
+          </ul>
+        </div>
+        <div class="proof">
+          <strong>80.6 → 100%</strong>
+          <span>accuracy on a benchmark plan after tuning the plan reader</span>
+        </div>
+      </li>
+
+      <li class="feature">
+        <div class="num" aria-hidden="true">03</div>
+        <div class="feature-body">
+          <p class="meta"><span class="status">Multi-tenant SaaS</span> Founder, sole developer · Apr – Jul 2026</p>
+          <h3>gitcrew</h3>
+          <p class="tagline">A multi-agent coding orchestrator.</p>
+          <p>gitcrew grades GitHub issues, plans their dependencies as a graph, and runs parallel Claude agents in isolated git worktrees that open pull requests. I grew it from a local CLI into a multi-tenant SaaS with Stripe billing and a live dashboard, and built the eval framework that measures it.</p>
+          <ul class="tags">
+            <li>TypeScript</li>
+            <li>Next.js</li>
+            <li>Postgres</li>
+            <li>Claude API</li>
+            <li>Stripe</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+        <div class="proof">
+          <strong>292</strong>
+          <span>agent runs put through the eval framework</span>
+        </div>
+      </li>
+
+      <li class="feature">
+        <div class="num" aria-hidden="true">04</div>
+        <div class="feature-body">
+          <p class="meta"><span class="status">My daily driver</span> Sole developer · Sep – Nov 2026</p>
+          <h3>wheel</h3>
+          <p class="tagline">A supervised runner for fleets of coding agents.</p>
+          <p>A local control plane with a hub and spokes: it launches Claude Code and Codex agents in isolated worktrees, accepts work only when the declared checks pass, and merges only when I approve. Every line an agent writes is logged, and one console shows the whole fleet.</p>
+          <ul class="tags">
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>React</li>
+            <li>Claude Code</li>
+            <li>Codex</li>
+          </ul>
+        </div>
+        <div class="proof">
+          <strong>191</strong>
+          <span>agent sessions across 8 projects in 10 weeks</span>
+        </div>
+      </li>
+
+      <li class="feature">
+        <div class="num" aria-hidden="true">05</div>
+        <div class="feature-body">
+          <p class="meta"><span class="status">Deployed</span> Sole developer · Dec 2026</p>
+          <h3>Hotel maintenance tracker</h3>
+          <p class="tagline">A mobile-first maintenance log for hotel staff.</p>
+          <p>The front desk reports a problem; maintenance and housekeeping see it on their phones, start it, add notes and photos, and mark it done. Staff sign in with a private link, so nobody needs a password, and CI deploys to separate staging and production sites.</p>
+          <ul class="tags">
+            <li>Next.js</li>
+            <li>SQLite</li>
+            <li>Web Push</li>
+            <li>Tailwind</li>
+            <li>Fly.io</li>
+          </ul>
+        </div>
+        <div class="proof">
+          <strong>~5 s</strong>
+          <span>for every open screen to update itself</span>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<section id="built" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Also built</p>
+      <h2>More from the workshop.</h2>
+    </div>
+
+    <div class="cards">
+
+      <article class="card">
+        <h3>Buggy</h3>
+        <p>An AI-native field-service platform for pest-control companies: one app for sales reps, technicians, managers and owners.</p>
+        <p class="stack">Next.js · React Native · SwiftUI</p>
+      </article>
+
+      <article class="card">
+        <h3>Guild Wars</h3>
+        <p>Where World of Warcraft Mythic+ players find teammates, build a roster and compete in live-cast keystone tournaments.</p>
+        <p class="stack">Next.js · Prisma · Stripe</p>
+      </article>
+
+      <article class="card">
+        <h3>Raid Log Coach</h3>
+        <p>Tells a raider why their log differs from the best logs for their spec on that boss, and what to do about it.</p>
+        <p class="stack">Warcraft Logs</p>
+      </article>
+
+      <article class="card">
+        <h3>MVP Stress Test</h3>
+        <p>Helps founders stress-test an MVP by finding the user count where the app breaks.</p>
+        <p class="stack">Load testing · CLI</p>
+      </article>
+
+      <article class="card">
+        <h3>Trendcutter</h3>
+        <p>Finds what is working on social platforms, explains why, and drafts short-form clips that a human approves before anything is published.</p>
+        <p class="stack">TypeScript · three services</p>
+      </article>
+
+      <article class="card">
+        <h3>KPI Dashboard</h3>
+        <p>Copies a team's Google Sheets into Postgres every 15 minutes and turns them into one live dashboard.</p>
+        <p class="stack">Next.js · Postgres · Tailwind</p>
+      </article>
+
+      <article class="card">
+        <h3>College Swap</h3>
+        <p>A marketplace for dorm items, open only to students with a verified .edu address.</p>
+        <p class="stack">Next.js · React Native · Prisma</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/Tonkel/manuscript-translator">Manuscript Translator</a></h3>
+        <p>Translates scanned historical manuscripts into English while preserving the original page layout.</p>
+        <p class="stack">Next.js · SQLite · Drizzle</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/Tonkel/trip-planner">Trip Planner</a></h3>
+        <p>An agentic trip planner, built twice: once in Python, and once on Google's agent framework.</p>
+        <p class="stack">Python · AI agents</p>
+      </article>
+
+      <article class="card">
+        <h3><a href="https://github.com/Tonkel/food-insecurity-app">Food Access Demo</a></h3>
+        <p>A demo web app for a USU service-learning proposal that lets students request free groceries.</p>
+        <p class="stack">Web app · demo</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="ideas" class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Ideas</p>
+      <h2>On the bench.</h2>
+      <p class="section-note">Written down and scoped, not yet shipped. If one of these is your problem too, I'd like to hear about it.</p>
+    </div>
+
+    <ul class="ideas">
+      <li>
+        <h3>Plumbing CRM</h3>
+        <p>A field-service CRM for plumbing companies: customers, jobs, invoices and payments.</p>
+      </li>
+      <li>
+        <h3>Insurance Agency CRM</h3>
+        <p>An agency management system for independent insurance agencies.</p>
+      </li>
+      <li>
+        <h3>Hotel PMS</h3>
+        <p>A property management system for a small hotel group: a front desk for staff and a public booking site for guests.</p>
+      </li>
+      <li>
+        <h3>1% Better</h3>
+        <p>Gamified self-improvement. Connect your reading, running, studying and language apps, keep streaks that earn experience, and share achievements with friends.</p>
+      </li>
+      <li>
+        <h3>App Updater</h3>
+        <p>Watches Apple and Android rule changes, keeps an app compliant, and shows the owner each change it proposes.</p>
+      </li>
+      <li>
+        <h3>International Ticket Portal</h3>
+        <p>One portal that digitizes ticket payments around the world.</p>
+      </li>
+      <li>
+        <h3>Open Agents</h3>
+        <p>Your coding agents as characters in a small world. Each one walks to wherever its work is: the library to read, the workshop to build.</p>
+      </li>
+      <li>
+        <h3>Service Hub</h3>
+        <p>A marketplace connecting people who need a job done with the independent workers and small businesses who do it.</p>
+      </li>
+      <li>
+        <h3>Tech Work</h3>
+        <p>A hub where learners host projects to collaborate on, enter contests, follow roadmaps for new tech and show their skills to hiring companies.</p>
+      </li>
+      <li>
+        <h3>Pro Forma Generator</h3>
+        <p>Takes a handful of inputs and produces a complete, presentation-ready pro forma.</p>
+      </li>
+      <li>
+        <h3>Server Watch</h3>
+        <p>A Discord bot that announces when World of Warcraft servers go down for maintenance and when they are back, with the reason and the expected wait.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="site-footer">
+  <div class="wrap">
+    <h2>Building something? Let's talk.</h2>
+    <p class="lede">I'm always glad to talk about software, AI agents, or an idea you want to get off the bench.</p>
+    <div class="contact">
+      <a href="mailto:w.tucker.cac@gmail.com">w.tucker.cac@gmail.com</a>
+      <a href="https://github.com/Tonkel">github.com/Tonkel</a>
+    </div>
+    <div class="copyright">© 2026 Will Tonkel</div>
+  </div>
+</footer>
+
+</body>
+</html>
